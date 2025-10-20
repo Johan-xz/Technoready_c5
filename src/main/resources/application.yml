@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: order-api
+
+  profiles:
+    # Perfil activo por defecto: desarrollo
+    active: dev
+
+  mvc:
+    pathmatch:
+      matching-strategy: ant_path_matcher
+
+server:
+  port: 8080
+
+logging:
+  level:
+    root: INFO
+    org.springframework.web: INFO
+    org.hibernate.SQL: DEBUG
