@@ -9,7 +9,5 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 public class OrderRequest {
     private String customerName;
-    private Double total;
-
-    
+    private Double total; 
 }
